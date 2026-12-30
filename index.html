@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Belote Version Gasy</title>
+    <style>
+        body {
+            background-color: #1b5e20;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .table {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid #81c784;
+            border-radius: 15px;
+            background-color: #2e7d32;
+        }
+        .joueur {
+            margin: 15px;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #ffb300;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Belote Version Gasy</h1>
+    <p>Équipe 1 : A & B | Équipe 2 : C & D</p>
+
+    <div class="table">
+        <div class="joueur"><strong>Joueur B (Partenaire)</strong><div id="main-B">Cartes cachées</div></div>
+        <div style="display: flex; justify-content: space-between;">
+            <div class="joueur"><strong>Joueur D</strong><div id="main-D">Cartes cachées</div></div>
+            <div class="joueur"><strong>Tapis central</strong><div id="pli">En attente...</div></div>
+            <div class="joueur"><strong>Joueur C</strong><div id="main-C">Cartes cachées</div></div>
+        </div>
+        <div class="joueur"><strong>Joueur A (Vous)</strong><div id="main-A">Cliquez sur Distribuer</div></div>
+    </div>
+
+    <button onclick="alert('Prochaine étape : la distribution des cartes !')">Distribuer les cartes</button>
+
+</body>
+</html>
